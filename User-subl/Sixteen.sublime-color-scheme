@@ -1,0 +1,6 @@
+{    "globals":
+	{
+		// "block_caret": "var(grey4)"
+		"block_caret": "var(orange2)"
+	}
+}

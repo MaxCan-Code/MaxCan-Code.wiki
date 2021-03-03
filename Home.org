@@ -1,0 +1,3 @@
+#+begin_src sh
+/bin/bash -c "$(curl -fsSL https://github.com/MaxCan-Code/MaxCan-Code/wiki/initrc.sh)"
+#+end_src
