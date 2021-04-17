@@ -1,5 +1,0 @@
-#+begin_src sh
-caffeinate -i /bin/bash -c "$(curl -fsSL https://github.com/MaxCan-Code/MaxCan-Code/wiki/initrc.sh)"
-#+end_src
-# https://superuser.com/a/624183
-
