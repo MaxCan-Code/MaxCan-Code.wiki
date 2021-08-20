@@ -1,0 +1,67 @@
+* COMMENT setup
+** darwin
+uname "home"
+(from 🍎 icon dropdown -> spotlight) (S-? for tr/kb$) (S-i ter colo (not S-I!) (use S-N? caff git 3fing ⌨️ disable-spotlight monaco-18 hostname full-disk) (pswd shortcat 🔋 monitor defaults)
+pram
+
+https://github.com/bkuhlmann/mac_os-config#pre-install booting from external https://redd.it/jx7ay9 disable SIP
+
+** pacman
+archinstall: broadcom-wl
+
+paru -S --needed paru-bin darch (<immutable linux>) junest
+
+acpilight vim zsh terminus-font
+
+yay -S cdm sway foot kmomad (gdm gnome-control-center gnome-tweaks gnome-terminal) libinput-three-finger-drag
+
+gnome-shell --wayland
+
+
+** tasks.net
+if ppl donno wat im saying, what point in saying fast
+chill & drag words out
+pay me to interact w/ ppl
+being wrong: god given right: follow system 1
+silence = noncon{formance, dolance, vinced }
+phone out: readonly (like watching yt)
+disturbed environment->disturbed thought env (irreproducible)
+
+grad: plan for full slack
+early trash > late trash
+hl key point then mv on
+
+set up, config & implement new tools (follow & enhance instructions)
+
+theory of optimal and minimal implementation 
+no research in all latex math
+
+testing / debugging / documenting open source packages in: compu sci w/ pde + org, minimal irreverent tweak 
+
+imath: too many non-idealistic complexities/considerations
+CT:
+pow usr of math
+powerful hard tool: like learning vimacs
+
+greg fasial jane sean for rec letts
+
+talk:
+identify audience
+define goal/punchline, tell that 1 thing
+
+delay irrelevant Qs
+undertime + appendix Qs > overtime
+type out ambiguous terms
+
+share knowledge, not show
+school: system to validate learned knowledge 
+
+** tasks.gmail
+sandbag asmts asap, sooner trash > later trash
+
+peasant matters = air
+false and air
+getting mad at a screen
+
+trouble: make universal
+reject all claims, let them justify
