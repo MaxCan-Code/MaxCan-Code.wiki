@@ -5,45 +5,15 @@ uname "home"
 pram
 
 https://github.com/bkuhlmann/mac_os-config#pre-install booting from external https://redd.it/jx7ay9 disable SIP
-
-** pacman
-archinstall: broadcom-wl
-
-paru -S --needed paru-bin darch (<immutable linux>) junest
-
-acpilight vim zsh terminus-font
-
-yay -S cdm sway foot kmomad (gdm gnome-control-center gnome-tweaks gnome-terminal) libinput-three-finger-drag
-
-gnome-shell --wayland
-
-
 ** tasks.net
-if ppl donno wat im saying, what point in saying fast
 chill & drag words out
-pay me to interact w/ ppl
-being wrong: god given right: follow system 1
-silence = noncon{formance, dolance, vinced }
-phone out: readonly (like watching yt)
-disturbed environment->disturbed thought env (irreproducible)
+pay me to acknowledge ppl
 
 grad: plan for full slack
 early trash > late trash
 hl key point then mv on
 
-set up, config & implement new tools (follow & enhance instructions)
-
-theory of optimal and minimal implementation 
-no research in all latex math
-
-testing / debugging / documenting open source packages in: compu sci w/ pde + org, minimal irreverent tweak 
-
-imath: too many non-idealistic complexities/considerations
-CT:
-pow usr of math
-powerful hard tool: like learning vimacs
-
-greg fasial jane sean for rec letts
+imath: too many non-idealistic complexities/contexts
 
 talk:
 identify audience
@@ -52,16 +22,28 @@ define goal/punchline, tell that 1 thing
 delay irrelevant Qs
 undertime + appendix Qs > overtime
 type out ambiguous terms
+reject all claims, let them justify
 
 share knowledge, not show
-school: system to validate learned knowledge 
+school: system to validate learned knowledge
 
-** tasks.gmail
-sandbag asmts asap, sooner trash > later trash
+words mean jack
+nothin todo: think abt wat todo & let things come
+things unrznable by default
 
-peasant matters = air
-false and air
-getting mad at a screen
+junk prompt -> junk response
+only take orders from superiors
+dont even exist
+call me n times
 
-trouble: make universal
-reject all claims, let them justify
+strive for your own gains
+big fish round here
+slowed reply on purpose
+dismiss anxious self
+gotten too comfortable?
+not complying wit u out here
+
+hard when time to be hard
+chill when time to chill
+
+see other ppl <- do things my way
